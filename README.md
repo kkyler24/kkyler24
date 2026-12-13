@@ -35,49 +35,6 @@ I advocate for a proactive approach to governance where controls are measurable,
 
 <img src="assets/governance-specializations.svg" width="100%" alt="AI Governance &amp; Responsible AI; GRC Engineering &amp; Compliance Automation; Data Governance &amp; Privacy; Security Assurance &amp; Risk Management; Cybersecurity &amp; Cloud Engineering.">
 
-<details>
-<summary>Read the specialization details</summary>
-
-**AI Governance &amp; Responsible AI**
-
-AI risk assessments, lifecycle governance, responsible adoption, human oversight, AI vendor risk, and regulatory alignment.
-
-NIST AI RMF · ISO/IEC 42001 · AI assurance
-
----
-
-**GRC Engineering &amp; Compliance Automation**
-
-Automated compliance workflows, policy as code, continuous control monitoring, evidence collection, and sustainable audit readiness.
-
-Automation · Control assurance · Continuous compliance
-
----
-
-**Data Governance &amp; Privacy**
-
-Data asset management, data integrity, privacy compliance, governance reporting, and responsible data utilization.
-
-FERPA · HIPAA · Data classification · Power BI
-
----
-
-**Security Assurance &amp; Risk Management**
-
-Risk registers, third-party risk assessments, control effectiveness, access governance, audit evidence, and remediation tracking.
-
-ISO 27001 · SOC 2 · HITRUST · Third-party risk
-
----
-
-**Cybersecurity &amp; Cloud Engineering**
-
-Security operations, cloud infrastructure, infrastructure as code, identity management, vulnerability management, and security monitoring.
-
-AWS · Microsoft Entra ID · SIEM
-
-</details>
-
 ---
 
 ## ⚙️ What I Build
