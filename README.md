@@ -14,6 +14,17 @@ My journey into technology began in the classroom, designing educational softwar
 
 ---
 
+## 🚀 Featured Projects
+
+1. **[AWS Microservices App](https://github.com/kkyler24/awsmicroservicesproject)**  
+   A Python and Flask machine-learning API packaged with Docker, with deployment scripts and CircleCI configuration.
+2. **[AWS CloudFormation](https://github.com/kkyler24/Cloudformation)**  
+   Infrastructure as code for AWS network and server stacks, with parameter files and scripts to create and update the stacks.
+3. **[Morse Code Learning Academy v1.5](https://kkyler24.github.io/mcla-classic/)** · [Source code](https://github.com/kkyler24/mcla-classic)  
+   An educational game demo based on a classroom activity I used to make reading practice more accessible for children with learning disabilities.
+
+---
+
 ## 🛡️ Engineering Better Governance
 
 **Beyond checkbox compliance.**
@@ -71,50 +82,6 @@ Our Shared Foundation
 Engineering · Innovation · Accountability · Accessibility · Human Impact
 
 *Technology should empower, not exclude.*
-
----
-
-## 🚀 Featured Projects
-
-Turning governance requirements and creative ideas into practical solutions.
-
-**AI Governance &amp; Risk Management**
-
-Responsible AI · AI Assurance
-
-(Planned)
-
-Exploring AI system inventories, risk assessments, lifecycle oversight, governance controls, and AI vendor risk.
-
----
-
-**Continuous Compliance &amp; Control Assurance**
-
-GRC Engineering · Automation
-
-(Planned)
-
-Exploring automated control checks, evidence collection, compliance dashboards, and continuous audit readiness.
-
----
-
-**Third-Party Risk Engineering**
-
-Vendor Governance · Risk Management
-
-(Planned)
-
-Exploring structured vendor assessments, risk scoring, remediation workflows, and continuous third-party oversight.
-
----
-
-**[Morse Code Learning Academy v1.5](https://kkyler24.github.io/mcla-classic/)** · [Source code](https://github.com/kkyler24/mcla-classic)
-
-Inclusive Educational Technology
-
-(Published)
-
-An interactive educational gaming application designed to make learning more accessible and engaging for children with learning disabilities.
 
 ---
 
