@@ -18,7 +18,7 @@ My journey into technology began in the classroom, designing educational softwar
 
 ## 🚀 Featured Projects
 
-1. **[AWS Microservices App](https://github.com/kkyler24/awsmicroservicesproject)**  
+1. **[AWS Microservices App](https://github.com/kkyler24/home-price-lab)**  
    A Python and Flask machine-learning API packaged with Docker, with deployment scripts and CircleCI configuration.
 2. **[AWS CloudFormation](https://github.com/kkyler24/Cloudformation)**  
    Infrastructure as code for AWS network and server stacks, with parameter files and scripts to create and update the stacks.
