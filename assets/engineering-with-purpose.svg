@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 256" role="img" aria-labelledby="title desc">
+<title id="title">Engineering with Purpose</title><desc id="desc">Governance, Innovation, Education, and Human Impact. Bahamian sea blue and teal banner.</desc>
+<defs><linearGradient id="sea" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#082f3b"/><stop offset="1" stop-color="#0b5960"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#73e8df" stroke-opacity=".09"/></pattern></defs>
+<rect width="880" height="256" rx="24" fill="url(#sea)"/><rect width="880" height="256" rx="24" fill="url(#grid)"/>
+<path d="M879 127c-114-4-122 64-229 75-85 9-180-10-296 54h502a24 24 0 0 0 24-24z" fill="#35c1be" fill-opacity=".19"/>
+<path d="M879 173c-127-12-127 52-244 51-65 0-89 4-160 32h381a24 24 0 0 0 24-24z" fill="#55efdb" fill-opacity=".23"/>
+<path d="M879 126c-114-4-122 64-229 75-85 9-180-10-296 54" fill="none" stroke="#5ff4dd" stroke-opacity=".52"/>
+<rect x="50" y="48" width="36" height="4" rx="2" fill="#80ffeb"/>
+<g font-family="system-ui,Segoe UI,sans-serif"><text x="50" y="83" fill="#acfff0" font-size="17" font-weight="650" letter-spacing="2.8">KY KYLER / GRC ENGINEERING</text>
+<text x="48" y="143" fill="#fffaf1" font-size="52" font-weight="750" letter-spacing="-1">Engineering with Purpose</text>
+<text x="50" y="185" fill="#c6f7ed" font-size="23">Governance · Innovation · Education · Human Impact</text></g></svg>
