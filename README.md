@@ -14,6 +14,8 @@ My journey into technology began in the classroom, designing educational softwar
 
 ---
 
+<img src="assets/credentials.svg" width="100%" alt="CISSP exam passed, certification pending; CISM; ISO/IEC 27001 Lead Auditor.">
+
 ## 🚀 Featured Projects
 
 1. **[AWS Microservices App](https://github.com/kkyler24/awsmicroservicesproject)**  
@@ -30,6 +32,11 @@ My journey into technology began in the classroom, designing educational softwar
 **Beyond checkbox compliance.**
 
 I advocate for a proactive approach to governance where controls are measurable, evidence is reliable, risks are actionable, and audit readiness is continuous.
+
+<img src="assets/governance-specializations.svg" width="100%" alt="AI Governance &amp; Responsible AI; GRC Engineering &amp; Compliance Automation; Data Governance &amp; Privacy; Security Assurance &amp; Risk Management; Cybersecurity &amp; Cloud Engineering.">
+
+<details>
+<summary>Read the specialization details</summary>
 
 **AI Governance &amp; Responsible AI**
 
@@ -69,13 +76,13 @@ Security operations, cloud infrastructure, infrastructure as code, identity mana
 
 AWS · Microsoft Entra ID · SIEM
 
+</details>
+
 ---
 
 ## ⚙️ What I Build
 
-### Two ways I build
-
-<img src="assets/shared-foundation.svg" width="100%" alt="Governance and security engineering and inclusive educational technology share a foundation.">
+<img src="assets/shared-foundation.svg" width="100%" alt="Engineering with Purpose: governance and security engineering, and inclusive educational technology, share a foundation of engineering, innovation, accountability, accessibility, and human impact.">
 
 Our Shared Foundation
 
@@ -91,7 +98,6 @@ Engineering · Innovation · Accountability · Accessibility · Human Impact
 **Security and cloud:** AWS, Microsoft Sentinel, Panther SIEM  
 **Building and reporting:** SQL, HTML, CSS, JavaScript; currently refreshing React and building on Python fundamentals.
 
-**Credentials:** CISM · ISO/IEC 27001 Lead Auditor · CISSP exam passed (certification pending)
 
 ---
 
