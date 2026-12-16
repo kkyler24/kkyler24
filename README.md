@@ -18,12 +18,12 @@ My journey into technology began in the classroom, designing educational softwar
 
 ## 🚀 Featured Projects
 
-1. **[AWS Microservices App](https://github.com/kkyler24/awsmicroservicesproject)**  
-   A Python and Flask machine-learning API packaged with Docker, with deployment scripts and CircleCI configuration.
-2. **[AWS CloudFormation](https://github.com/kkyler24/Cloudformation)**  
-   Infrastructure as code for AWS network and server stacks, with parameter files and scripts to create and update the stacks.
-3. **[Morse Code Learning Academy v1.5](https://kkyler24.github.io/mcla-classic/)** · [Source code](https://github.com/kkyler24/mcla-classic)  
-   An educational game demo based on a classroom activity I used to make reading practice more accessible for children with learning disabilities.
+1. **[Home Price Lab](https://kkyler24.github.io/awsmicroservicesproject/)** · [Source code](https://github.com/kkyler24/awsmicroservicesproject)  
+   I built and deployed a Flask housing-price API on AWS for my DevOps capstone, packaged it with Docker, and automated checks with CircleCI. The live demo runs in the browser using fictional comparable sales.
+2. **[Morse Code Learning Academy v2.0 (React)](https://kkyler24.github.io/MCLAReact/)** · [Source code](https://github.com/kkyler24/MCLAReact)  
+   I rebuilt my Morse code learning site in React. It started as a classroom game to help children with learning disabilities practice sounding out letters and reading.
+3. **[Morse Code Learning Academy Classic v1.5](https://kkyler24.github.io/mcla-classic/)** · [Source code](https://github.com/kkyler24/mcla-classic)  
+   The earlier HTML, CSS, and JavaScript edition shows where the Morse code game started and how the project evolved.
 
 ---
 
