@@ -4,7 +4,7 @@
 
 **Engineer by profession. Educator at heart. Innovator by curiosity.**
 
-I’m a GRC engineer specializing in audit readiness and AI governance. I help teams stay audit-ready year-round by automating control checks, collecting evidence, and flagging gaps early. In AI governance, I help teams identify who could be affected by an AI tool and address risks before it goes live.
+I’m a GRC engineer specializing in AI data governance. I help teams stay audit-ready year-round by automating control checks, collecting evidence, and flagging gaps early. In AI governance, I help teams identify who could be affected by an AI tool and address risks before it goes live.
 
 My professional experience spans cybersecurity engineering, security operations, cloud infrastructure, regulatory compliance, risk management, and security assurance. I've supported audit readiness and compliance initiatives across ISO 27001, SOC 2, HITRUST, HIPAA, and higher education data governance.
 
